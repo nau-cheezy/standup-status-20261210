@@ -8,8 +8,9 @@ $MAKEFUN_OUTPUT_DIR/entry.txt (default ./output).
 
 import os
 import sys
+from pathlib import Path
 
-ENTRY = "entry.txt"
+ENTRY = Path(__file__).resolve().parent / "entry.txt"
 
 
 def fail(message):
